@@ -1,0 +1,117 @@
+<div class="main-div">
+    <p>phase-7-optimization works!</p>
+    <strong>
+        Server side rendering :
+    </strong>
+    <p>
+        Server side rendering is the process of rendering of the web page on the server side and sending the fully
+        rendered html to the client .
+        In these the server generate the html dynamically based on request url and data then send it to the client
+    </p>
+    <p>Feature</p>
+    <ul class="mb-[20px]">
+        <li>
+            It reduces the time to load initial page by delivering pre-rendered HTML directly to the client.
+        </li>
+        <li>
+            Search engines can easily crawl and index pages rendered on the server side.
+        </li>
+        <li>It is rendered on server side so users can see content quicker, especially on slower connections or devices.
+        </li>
+        <li>
+            It ensures that basic content is available to users even if JavaScript is disabled or fails to load.
+        </li>
+    </ul>
+    <hr>
+    <strong class="mt-[10px]">
+        Client-Side Rendering (CSR)
+    </strong>
+    <p>
+        Client side rendering is the process of rendering web pages on the client side using JavaScript after the
+        initial HTML is loaded. In this, the browser loads a minimal HTML document then JavaScript retrieves data from
+        the server and generates the HTML dynamically.
+    </p>
+    <ul class="mb-[20px]">
+        <li>
+            It allows for dynamic content loading without refreshing the entire page.
+        </li>
+        <li>
+            In this, the web applications can provide highly interactive user interfaces and create a complex
+            interactions such as drag-and-drop, real-time updates etc..
+        </li>
+        <li>
+            Once the initial page is loaded, subsequent interactions typically result in faster response times since
+            only the necessary data is fetched from the server
+        </li>
+        <li>
+            It allows us to do asynchronous data loading.
+        </li>
+    </ul>
+    <hr>
+    <div class="mt-[10px]">
+        <p>
+            LCP means Largest Contentful Paint and it is one of the key metrics proposed in the Web Vitals. That are
+            created by Google, to improve user experience on the web. LCP become so important it is now included in the
+            Core Web Vitals which is a subset of the Web Vitals. The Core Web Vitals consists of three metrics, each one
+            representing a different aspect of user experience, that can be measured in the field.
+        </p>
+        <strong>
+            The purpose of Largest Contentful Paint is to measure the loading experience
+        </strong>
+        <p>
+            According to Core Web Vitals, the LCP should take less than 2.5 seconds (on both mobile and desktop
+            devices). An indication of poor LCP is when it takes more than 4 seconds. Anything in between simply needs
+            improvement.
+        </p>
+    </div>
+    <hr>
+    <div class="mb-[20px] mt-[20px]">
+        <strong>
+            Lazy loading
+        </strong>
+        <p>
+            Delays loading the image until it is about to appear in the viewport
+        </p>
+        <p>
+            Reduces initial page load time.
+            <br>
+            Saves bandwidth, especially for images that are far down the page.
+            <br>
+            Improves performance scores (like Google's Core Web Vitals).
+        </p>
+        <p>
+            fetching priority is there where broweser will fetch the image
+            <br>
+            hight = load immedidately as soon as possible
+            <br>
+            low = load later (ike a background image below the fold)
+            <br>
+            auto = default broweser decide when to render and show
+        </p>
+
+        <img alt="main pizza" width="400" height="400" loading="lazy" fetchpriority="auto"
+            src="https://image-optimization-app.vercel.app/assets/pizza-hero.jpg" />
+    </div>
+    <hr>
+    <div class="mb-[20px] mt-[20px]">
+        <strong>
+            Priority
+        </strong>
+        <div>
+            <p>
+                basically : Loading order and resource allocation
+            </p>
+
+            <p>
+                Browsers have limited network resources. If a page has many images, scripts, and styles, the browser has
+                to decide which resources to fetch first.
+            </p>
+            <p>
+                High priority: Load this image as soon as possible—it's important for the page layout or ux.
+                <br>
+                Low priority: This image can wait until other critical resources are loaded.
+            </p>
+            <img src="https://image-optimization-app.vercel.app/assets/pizza-3.jpg"   width="400" height="400" fetchpriority="high" alt="Hero Image">
+        </div>
+    </div>
+</div>

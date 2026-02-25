@@ -1,0 +1,55 @@
+<div class="main-div">
+    <p>phase-3-condition works!</p>
+
+    @if(display){
+    <div>
+        These condition will only shown <strong>if</strong> the display is true
+    </div>
+    }
+
+
+    @else if(displayElseIf){
+    <div>
+        These condition will only shown <strong> else if</strong> the display is true
+    </div>
+    }
+    <div class="buttonCss">
+        <button (click)="showValue()">Show Valie</button>
+        <button (click)="HideValue()">Hide Value</button>
+    </div>
+
+    <div style="margin-top: 10px;">
+        For Loop Start :
+    </div>
+
+    <div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 10px;">
+        @for(user of users;track user) {
+        <div>{{user}}</div>
+        }
+    </div>
+
+    <div style="margin-top: 50px;">
+        Defer Concept :
+
+        <p>
+            In Angular 19, defer is used to lazy-load parts of a template so they are
+            only rendered when needed instead of at initial page load.
+        </p>
+
+        <p>
+            Its main purpose is to improve performance by reducing the initial bundle
+            size and speeding up first load.
+        </p>
+
+        <button #loadBtn class="border-[2px] border-[#000] p-[10px] rounded-[5px] bg-grey">Start Heavy Process</button>
+
+        @defer (on interaction(loadBtn)) {
+        {{ runHeavyCounter() }}
+        {{ performance }} ms
+        } @loading {
+        <p>Loading... Please wait</p>
+        } @placeholder {
+        <p>Click the button to start the deferred process.</p>
+        }
+    </div>
+</div>

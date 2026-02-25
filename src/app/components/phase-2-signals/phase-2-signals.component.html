@@ -1,0 +1,55 @@
+<div class="main-div">
+    <h3>
+        A signal is a wrapper around a value that notifies interest consumer when the value changes.Signal Can contain
+        any value , from primitive to complex data structure
+    </h3>
+    <p>
+        Simple word : A signal is a wrapper around a value.
+    </p>
+    <p>
+        That give a signal when value changes
+        <br/>
+        There is also writable Signal so in these signal we can read and write the value to.
+        <br/>
+        There is also compute signal which can't be update directly i.e it should be update from some where else.
+        eg : 
+    </p>
+     <!-- <p>
+            {{z()}}
+        </p>
+        <button (click)="showValue()">Show Value</button>
+        <button (click)="updateValue()">Update X</button> -->
+    <div>
+        <input type="text" placeholder="Enter product name" [(ngModel)]="filterText" />
+    </div>
+
+    <div class="products-container">
+        <ng-container *ngFor="let product of filteredCarts()">
+            <div class="product-card">
+                <div class="product-image">
+                    <img [src]="product.thumbnail" [alt]="product.title" />
+                </div>
+
+                <div class="product-info">
+                    <h4 class="product-title">{{ product.title }}</h4>
+                    <p class="product-category">{{ product.category | titlecase }}</p>
+                    <p class="product-description">{{ product.description }}</p>
+
+                    <div class="product-details">
+                        <span class="price">\${{ product.price }}</span>
+                        <span class="rating">⭐ {{ product.rating }}</span>
+                    </div>
+
+                    <div class="product-meta">
+                        <span *ngIf="product.stock > 0" class="in-stock">In Stock</span>
+                        <span *ngIf="product.stock === 0" class="out-of-stock">Out of Stock</span>
+                    </div>
+
+                    <button (click)="increment()" class="add-btn">
+                        Add to Cart ({{ count() }})
+                    </button>
+                </div>
+            </div>
+        </ng-container>
+    </div>
+</div>

@@ -1,0 +1,9 @@
+<div>
+     <p>Message from parent to child component using signal:</p>
+    <strong>{{ message() }}</strong>
+
+    <p> On Click below it will send the output from child to parent to clear the input text.</p>    
+    <div (click)="onClear()" class="border border-solid border-black padding-[4px] cursor-pointer w-[100px]">
+        Clear
+    </div>
+</div>

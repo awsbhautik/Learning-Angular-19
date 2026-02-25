@@ -1,0 +1,12 @@
+<div>
+    <p>parent-component works!</p>
+<input
+  #inputRef
+  type="text"
+  [value]="text()"
+  (input)="text.set(inputRef.value)"
+  class="border border-solid border-black"
+/>
+
+<app-child-component [message]="text()" (clear)="clearInput()" />
+</div>

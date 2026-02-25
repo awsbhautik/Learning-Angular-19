@@ -1,0 +1,35 @@
+<div class="p-6">
+
+  <div class="main-div">
+ <h2 class="flexApply">
+        Implementation of the standalone concept in the phase 1  
+      </h2>
+    <table class="min-w-full border border-gray-300 text-sm text-left">
+      
+      <thead class="bg-gray-100">
+        <tr>
+          <th class="border px-4 py-2">Cart ID</th>
+          <th class="border px-4 py-2">User ID</th>
+          <th class="border px-4 py-2">Total Products</th>
+          <th class="border px-4 py-2">Total Quantity</th>
+          <th class="border px-4 py-2">Total</th>
+          <th class="border px-4 py-2">Discounted Total</th>
+        </tr>
+      </thead>
+      <!--Not implementing the for loop in these -->
+      <tbody>
+        <tr *ngFor="let cart of carts" class="hover:bg-gray-50">
+          <td class="border px-4 py-2">{{ cart.id }}</td>
+          <td class="border px-4 py-2">{{ cart.userId }}</td>
+          <td class="border px-4 py-2">{{ cart.totalProducts }}</td>
+          <td class="border px-4 py-2">{{ cart.totalQuantity }}</td>
+          <td class="border px-4 py-2">${{ cart.total }}</td>
+          <td class="border px-4 py-2 text-green-600 font-medium">
+            ${{ cart.discountedTotal }}
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+</div>
